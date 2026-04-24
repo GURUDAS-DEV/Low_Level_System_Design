@@ -1,11 +1,11 @@
 class EnhancedThread
 {
-    private static EnhancedThread? instance;
+    private static volatile EnhancedThread? instance;
     private readonly static Object obj = new object();
 
     private EnhancedThread(){}
 
-    public EnhancedThread GetInstance()
+    public static EnhancedThread GetInstance()
     {
         if(instance == null)
         {
