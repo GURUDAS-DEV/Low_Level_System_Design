@@ -13,6 +13,7 @@ public class Email
         To = builder.To;
         Subject = builder.Subject;
         CC = builder.CC;
+        BCC = builder.BCC;
         Body = builder.Body;
         Priority = builder.Priority;
         Attachment = builder.Attachment;
