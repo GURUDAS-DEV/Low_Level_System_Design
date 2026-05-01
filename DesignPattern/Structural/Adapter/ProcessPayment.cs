@@ -3,7 +3,7 @@ public class ProcessPaymentClass : IProcessPayment
     private string transactionId;
     private bool paymentSuccessful;
 
-    ProcessPaymentClass()
+    public ProcessPaymentClass()
     {
         transactionId = "TXN_" + DateTimeOffset.Now.ToUnixTimeMilliseconds();
         paymentSuccessful = true;
