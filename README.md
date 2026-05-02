@@ -19,3 +19,8 @@ Install the .NET 10 SDK, then pass the project folder to `dotnet run`:
 ```sh
 dotnet run --project DesignPattern/Structural/Facade
 ```
+
+## Notes
+
+- [OOP relationships compared](docs/OOP_RELATIONSHIPS.md)
+- [DRY](DRY/DRY.Md)
